@@ -1,68 +1,18 @@
-<h1 align="center">Hi, I'm Jiya 👋</h1>
+# 💫 About Me:
+💫 **About Me:**<br>💻 Full-stack developer passionate about building modern, scalable, and intuitive web applications<br>🚀 Turning ideas into real-world products through projects, hackathons, and continuous learning<br><br>🛠️ **Tech Stack:** React, Node.js, TypeScript, JavaScript, Python, Java, HTML5, CSS3<br>⚡ **Tools & Libraries:** Tailwind CSS, GSAP, Flask, Git, GitHub, Figma<br>🗄️ **Backend & Databases:** REST APIs, MySQL, MongoDB, basic system design<br>🎯 **Currently Exploring:** AI-powered applications, modern web technologies, and interactive user experiences<br>⚡ **Fun Fact:** I enjoy transforming complex ideas into clean, fast, and user-friendly digital experiences<br><br>🤝 Open to collaborating on impactful projects, hackathons, open-source contributions, and innovative ideas.<br>
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Inter&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Computer+Science+Undergraduate;Exploring+Web+Development+and+Programming;Learning+by+Building+and+Practicing" />
-</p>
 
-<p align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212897752-cc8a2e44-6f8f-4b9f-8d2d-5c3a0c6a7b8e.gif" width="400"/>
-</p>
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/jiya-singh-4991442b4/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/JiyaSingh467434) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jiy5239@gmail.com) 
 
----
-
-## 👩‍💻 About Me
-
-I am a **Computer Science undergraduate** focused on building a strong foundation in programming and web technologies.  
-I enjoy learning through **hands-on practice**, experimenting with tools, and improving step by step.
-
-- 🎓 BTech Computer Science & Engineering  
-- 💡 Interested in software development, Blockchain, and system fundamentals  
-- 🌱 Constantly learning and improving  
-- 🧩 Believe in clean, readable, and reliable code  
+# 💻 Tech Stack:
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=jiya52&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=jiya52&theme=dark&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=jiya52&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
 ---
-<p align="center">
-<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="320"/>
-</p>
+[![](https://komarev.com/ghpvc/?username=jiya52&icon=0&color=0)](https://visitcount.itsvg.in)
 
----
-
-## 🛠 Skills & Tools
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,html,css,nodejs,java,c&theme=dark" />
-</p>
-
-<p align="center">
-<img src="https://user-images.githubusercontent.com/74038190/216656980-7e6e30d1-0d4f-4f3a-b3b6-3cfa61f3a1f4.gif" width="350"/>
-</p>
-
----
-
-## 📊 GitHub Overview
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=jiya52&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jiya52&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
-</p>
-
----
-
-## 🔗 Connect With Me
-
-<p align="center">
-<a href="https://www.linkedin.com/in/jiya-singh-4991442b4/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://linktr.ee/jiya_6" target="_blank">
-<img src="https://img.shields.io/badge/Linktree-43E660?style=for-the-badge&logo=linktree&logoColor=white"/>
-</a>
-<a href="mailto:jiy5239@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-</p>
-
----
-<p align="center">
-<sub>Thanks for visiting ✨</sub>
-</p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
